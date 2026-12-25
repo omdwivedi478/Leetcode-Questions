@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0349-intersection-of-two-arrays](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0383-ransom-note) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0409-longest-palindrome) |
 | [0771-jewels-and-stones](https://github.com/omdwivedi478/Leetcode-Questions/tree/master/0771-jewels-and-stones) |
